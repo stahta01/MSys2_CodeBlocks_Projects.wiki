@@ -14,15 +14,15 @@ The easiest way to install GTK+ and its dependencies in binary form is through t
 
 Note: in the following steps, we'll assume you're using a 64-bit Windows. Therefore, the package names include the x86_64 architecture identifier. If you're using a 32-bit Windows, please adapt the instructions below using the i686 architecture identifier.
 
-Step 1: Install MSYS2
+# Step 1: Install MSYS2
 
 Download the MSYS2 installer that matches your platform and follow the installation instructions.
-Step 2: Install GTK+3 and its dependencies
+# Step 2: Install GTK+3 and its dependencies
 
 Open a MSYS2 shell, and run:
 pacman -S mingw-w64-x86_64-gtk3
 
-Step 3 (optional): Install build tools
+# Step 3 (optional): Install build tools
 
 If you want to develop a GTK+3 application in other languages like C, C++, Fortran, etc, you'll need a compiler like gcc:
 pacman -S mingw-w64-x86_64-gcc
@@ -34,17 +34,17 @@ List of GTK+ dependencies
 
 GTK+ depends on several libraries:
 
-    GLib
-    cairo
-    Pango
-    ATK
-    gdk-pixbuf
+*     GLib
+*     cairo
+*     Pango
+*     ATK
+*     gdk-pixbuf
 
 To run GTK+ programs you will also need:
 
-    gettext-runtime
-    fontconfig
-    freetype
-    expat
-    libpng
-    zlib
+*     gettext-runtime
+*     fontconfig
+*     freetype
+*     expat
+*     libpng
+*     zlib
