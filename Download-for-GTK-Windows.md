@@ -24,5 +24,27 @@ pacman -S mingw-w64-x86_64-gtk3
 
 Step 3 (optional): Install build tools
 
-If you want to develop a GTK+3 application in other languages like C, C++, Fortran, etc, you'll need a compiler like gcc and other development tools:
+If you want to develop a GTK+3 application in other languages like C, C++, Fortran, etc, you'll need a compiler like gcc:
 pacman -S mingw-w64-x86_64-gcc
+
+Distributing GTK+ with your application
+
+You are welcome to redistribute GTK+ binaries, including applications that bundle them, on other web sites, CD-ROM, and other media. You don't have to ask for permission. That's one of the points of Free Software. One important thing that the GNU licenses require is that you must also redistribute the source code. This usually means at least the gettext, GLib, GTK+, Pango and Atk sources.
+List of GTK+ dependencies
+
+GTK+ depends on several libraries:
+
+    GLib
+    cairo
+    Pango
+    ATK
+    gdk-pixbuf
+
+To run GTK+ programs you will also need:
+
+    gettext-runtime
+    fontconfig
+    freetype
+    expat
+    libpng
+    zlib
