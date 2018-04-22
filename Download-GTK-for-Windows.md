@@ -23,7 +23,28 @@ Download the MSYS2 installer that matches your platform and follow the installat
 Open a MSYS2 shell, and run: <br>
 `pacman -S --needed mingw-w64-x86_64-gtk3`
 
-## Step 3 (optional): Install build tools
+## Step 3 (recommended): Install GTK+ core applications
+
+Glade is a GUI designer for GTK+. It lets you design your GUI and export it in XML format. You can then import your GUI from your code using the GtkBuilder API. Read the GtkBuilder section in the GTK+ manual for more information.
+
+To install Glade:
+pacman -S mingw-w64-x86_64-glade
+
+Devhelp is a help browser. It lets you easily navigate offline in the GTK+, glib and gobject API help relative to the version of these libraries installed on your system.
+
+To install Devhelp:
+pacman -S mingw-w64-x86_64-devhelp
+## Step 4 (optional): Install the Python bindings
+
+If you want to develop a GTK+3 application in Python, you need to install the Python bindings.
+
+If you develop in Python 3:
+pacman -S mingw-w64-x86_64-python3-gobject
+
+If you develop in Python 2:
+pacman -S mingw-w64-x86_64-python2-gobject 
+
+## Step 5 (optional): Install build tools
 
 If you want to develop a GTK+3 application in other languages like C, C++, Fortran, etc, you'll need a compiler like gcc:<br>
 `pacman -S --needed mingw-w64-x86_64-gcc`
