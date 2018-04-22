@@ -34,17 +34,17 @@ List of GTK+ dependencies
 
 GTK+ depends on several libraries:
 
-*     GLib
-*     cairo
-*     Pango
-*     ATK
-*     gdk-pixbuf
+* GLib
+* cairo
+* Pango
+* ATK
+* gdk-pixbuf
 
 To run GTK+ programs you will also need:
 
-*     gettext-runtime
-*     fontconfig
-*     freetype
-*     expat
-*     libpng
-*     zlib
+* gettext-runtime
+* fontconfig
+* freetype
+* expat
+* libpng
+* zlib
