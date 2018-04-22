@@ -17,6 +17,7 @@ Note: in the following steps, we'll assume you're using a 64-bit Windows. Theref
 ## Step 1: Install MSYS2
 
 Download the MSYS2 installer that matches your platform and follow the installation instructions.
+[Installer](http://www.msys2.org/)
 ## Step 2: Install GTK+3 and its dependencies
 
 Open a MSYS2 shell, and run: <br>
