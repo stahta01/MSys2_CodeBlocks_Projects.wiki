@@ -2,8 +2,8 @@ Note: These directions were based on [Download for Windows](https://www.gtk.org/
 
 Note: These instructions are intended for developers wanting to develop applications based on GTK+, not for end-users.
 
-Requirements
-Windows version
+# Requirements
+## Windows version
 
 GTK+ requires Windows Vista or later.
 
