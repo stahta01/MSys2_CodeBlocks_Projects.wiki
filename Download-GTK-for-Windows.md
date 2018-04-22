@@ -19,12 +19,12 @@ Note: in the following steps, we'll assume you're using a 64-bit Windows. Theref
 Download the MSYS2 installer that matches your platform and follow the installation instructions.
 ## Step 2: Install GTK+3 and its dependencies
 
-Open a MSYS2 shell, and run:
+Open a MSYS2 shell, and run: <br>
 `pacman -S mingw-w64-x86_64-gtk3`
 
 ## Step 3 (optional): Install build tools
 
-If you want to develop a GTK+3 application in other languages like C, C++, Fortran, etc, you'll need a compiler like gcc:
+If you want to develop a GTK+3 application in other languages like C, C++, Fortran, etc, you'll need a compiler like gcc:<br>
 `pacman -S mingw-w64-x86_64-gcc`
 
 # Distributing GTK+ with your application
